@@ -1,7 +1,12 @@
 streamlit
 google-generativeai
 langchain
+langchain-community
+langchain-google-genai
 faiss-cpu
 pypdf
 pytesseract
+PyMuPDF
+Pillow
 python-dotenv
+rank_bm25
