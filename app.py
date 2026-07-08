@@ -60,27 +60,7 @@ if "past_sessions" not in st.session_state: st.session_state.past_sessions = []
 if "session_counter" not in st.session_state: st.session_state.session_counter = 1
 if "interviewer_persona" not in st.session_state: st.session_state.interviewer_persona = "Encouraging Mentor"
 
-if "messages" not in st.session_state: 
-    welcome_text = """👋 **Welcome to your personal Career Assistant!**
 
-I am your AI Engineering Mentor, here to help you land your next big role. Here is what we can do together:
-* 📊 **Analyze your resume** to see if it matches your target job.
-* 🎤 **Conduct Mock Interviews** with dynamic, adaptive questions.
-* 💡 **Answer general career questions** or help you prep for specific companies.
-
-To get started, attach your resume using the 📎 icon below, or just say hi!"""
-    st.session_state.messages = [{"role": "assistant", "content": welcome_text}]
-
-if "workflow" not in st.session_state: st.session_state.workflow = "none"
-if "current_questions" not in st.session_state: st.session_state.current_questions = ""
-if "processed_file_sig" not in st.session_state: st.session_state.processed_file_sig = None
-if "analyze_clicked" not in st.session_state: st.session_state.analyze_clicked = False
-if "interview_active" not in st.session_state: st.session_state.interview_active = False
-if "interview_messages" not in st.session_state: st.session_state.interview_messages = []
-if "target_role" not in st.session_state: st.session_state.target_role = ""
-if "past_sessions" not in st.session_state: st.session_state.past_sessions = []
-if "session_counter" not in st.session_state: st.session_state.session_counter = 1
-if "interviewer_persona" not in st.session_state: st.session_state.interviewer_persona = "Encouraging Mentor"
 
 # Cache the model so we don't rebuild the API connection every time
 @st.cache_resource
