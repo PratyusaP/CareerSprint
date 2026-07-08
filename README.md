@@ -1,4 +1,4 @@
-# 🚀 CareerSprint: Agentic RAG-Driven Career Assistant
+# 🚀 CareerSprint: RAG-Driven Career Assistant
 
 An Agentic RAG-Driven Career Assistant designed to analyze resumes, provide actionable career improvements, and conduct highly contextual mock interviews for technical roles. 
 
